@@ -18,16 +18,16 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [georgringer/news](https://github.com/georgringer/news) - TYPO3 Extension news (3 days ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (4 days ago)
+- [georgringer/news](https://github.com/georgringer/news) - TYPO3 Extension news (4 days ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (5 days ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency vimeo/psalm to v7.24.0](https://github.com/tomasnorre/crawler/pull/1453) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
-- [[TASK] Read untyped array values through a shared ArrayUtility](https://github.com/tomasnorre/crawler/pull/1452) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Read the crawler log entries as typed QueueEntry objects](https://github.com/tomasnorre/crawler/pull/1451) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Cover reading the queue entry of the crawler log details](https://github.com/tomasnorre/crawler/pull/1450) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Keep queue entries and their parameters in typed objects](https://github.com/tomasnorre/crawler/pull/1449) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.24.0](https://github.com/tomasnorre/crawler/pull/1453) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [[TASK] Read untyped array values through a shared ArrayUtility](https://github.com/tomasnorre/crawler/pull/1452) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (2 days ago)
+- [[TASK] Read the crawler log entries as typed QueueEntry objects](https://github.com/tomasnorre/crawler/pull/1451) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (2 days ago)
+- [[TASK] Cover reading the queue entry of the crawler log details](https://github.com/tomasnorre/crawler/pull/1450) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (2 days ago)
+- [[TASK] Keep queue entries and their parameters in typed objects](https://github.com/tomasnorre/crawler/pull/1449) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -45,11 +45,11 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
-- [symfony/polyfill-uuid](https://github.com/symfony/polyfill-uuid) - Symfony polyfill for uuid functions (1 day ago)
-- [symfony/polyfill-php86](https://github.com/symfony/polyfill-php86) - Symfony polyfill backporting some PHP 8.6&#43; features to lower PHP versions (1 day ago)
-- [symfony/messenger](https://github.com/symfony/messenger) - Helps applications send and receive messages to/from other applications or via message queues (1 day ago)
-- [symfony/doctrine-messenger](https://github.com/symfony/doctrine-messenger) - Symfony Doctrine Messenger Bridge (1 day ago)
-- [sabbelasichon/typo3-debug-dump-pass](https://github.com/sabbelasichon/typo3-debug-dump-pass) - Add Container debug dump pass for better static analysis (TYPO3-Rector, PHPStan) (1 day ago)
+- [symfony/polyfill-uuid](https://github.com/symfony/polyfill-uuid) - Symfony polyfill for uuid functions (2 days ago)
+- [symfony/polyfill-php86](https://github.com/symfony/polyfill-php86) - Symfony polyfill backporting some PHP 8.6&#43; features to lower PHP versions (2 days ago)
+- [symfony/messenger](https://github.com/symfony/messenger) - Helps applications send and receive messages to/from other applications or via message queues (2 days ago)
+- [symfony/doctrine-messenger](https://github.com/symfony/doctrine-messenger) - Symfony Doctrine Messenger Bridge (2 days ago)
+- [sabbelasichon/typo3-debug-dump-pass](https://github.com/sabbelasichon/typo3-debug-dump-pass) - Add Container debug dump pass for better static analysis (TYPO3-Rector, PHPStan) (2 days ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
