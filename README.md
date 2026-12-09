@@ -17,21 +17,21 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### 👷 Check out what I'm currently working on
 
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (1 day ago)
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (2 days ago)
 - [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (1 week ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency vimeo/psalm to v7.31.0](https://github.com/tomasnorre/crawler/pull/1519) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
-- [Update dependency rector/rector to v2.9.4](https://github.com/tomasnorre/crawler/pull/1518) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Use plain bullets for breaking changes in the CHANGELOG](https://github.com/tomasnorre/crawler/pull/1517) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [!!! [TASK] Use a value object for the crawler configuration](https://github.com/tomasnorre/crawler/pull/1516) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Replace the getPageTSconfigForId and expandParameters hooks with events](https://github.com/tomasnorre/crawler/pull/1515) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.32.0](https://github.com/tomasnorre/crawler/pull/1535) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
+- [[BUGFIX] Keep colons in the values of table options](https://github.com/tomasnorre/crawler/pull/1534) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [[TASK] Keep the expanded parameter values only for rendered rows](https://github.com/tomasnorre/crawler/pull/1533) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency symplify/phpstan-rules to v14.21.0](https://github.com/tomasnorre/crawler/pull/1532) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [[BUGFIX] Look up table records when an additional table has a uid field](https://github.com/tomasnorre/crawler/pull/1531) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [georgringer/news](https://github.com/georgringer/news) ([14.1.3](https://github.com/georgringer/news/releases/tag/14.1.3), 5 days ago) - TYPO3 Extension news
+- [georgringer/news](https://github.com/georgringer/news) ([14.1.3](https://github.com/georgringer/news/releases/tag/14.1.3), 6 days ago) - TYPO3 Extension news
 - [tomasnorre/typo3-upload-ter](https://github.com/tomasnorre/typo3-upload-ter) ([v4.0.0](https://github.com/tomasnorre/typo3-upload-ter/releases/tag/v4.0.0), 2 weeks ago) - GitHub Action that helps you upload your Extensions to TER
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) ([13.0.1](https://github.com/tomasnorre/crawler/releases/tag/13.0.1), 1 month ago) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc.
 
@@ -39,17 +39,17 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 - [Simple backups with Restic](https://blog.tomasnorre.dk/blog/backup-with-restic/) (1 month ago)
 - [How to install PHP on Ubuntu 26.04](https://blog.tomasnorre.dk/blog/how-to-install-php-on-ubuntu-2604/) (1 month ago)
-- [Self-hosted Docker Registry](https://blog.tomasnorre.dk/blog/self-hosted-docker-registry/) (7 months ago)
+- [Self-hosted Docker Registry](https://blog.tomasnorre.dk/blog/self-hosted-docker-registry/) (8 months ago)
 - [Post Ideas](https://blog.tomasnorre.dk/blog/post-ideas/) (8 months ago)
 - [Jigsaw - Related articles](https://blog.tomasnorre.dk/blog/jigsaw-related-articles/) (10 months ago)
 
 #### ⭐ Recent stars
 
-- [boundwize/structarmed](https://github.com/boundwize/structarmed) - 🛡️ Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced (2 days ago)
-- [symfony/polyfill-uuid](https://github.com/symfony/polyfill-uuid) - Symfony polyfill for uuid functions (1 week ago)
-- [symfony/polyfill-php86](https://github.com/symfony/polyfill-php86) - Symfony polyfill backporting some PHP 8.6&#43; features to lower PHP versions (1 week ago)
-- [symfony/messenger](https://github.com/symfony/messenger) - Helps applications send and receive messages to/from other applications or via message queues (1 week ago)
-- [symfony/doctrine-messenger](https://github.com/symfony/doctrine-messenger) - Symfony Doctrine Messenger Bridge (1 week ago)
+- [symfony/polyfill-time](https://github.com/symfony/polyfill-time) - Symfony polyfill for the Time API added to PHP 8.6 (1 day ago)
+- [symfony/polyfill-deepclone](https://github.com/symfony/polyfill-deepclone) - Symfony polyfill for the deepclone extension (1 day ago)
+- [illuminate/queue](https://github.com/illuminate/queue) - [READ ONLY] Subtree split of the Illuminate Queue component (see laravel/framework) (1 day ago)
+- [illuminate/database](https://github.com/illuminate/database) - [READ ONLY] Subtree split of the Illuminate Database component (see laravel/framework) (1 day ago)
+- [danog/ipc](https://github.com/danog/ipc) - Async IPC component for AMPHP (1 day ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
