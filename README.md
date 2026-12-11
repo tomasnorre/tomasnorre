@@ -18,13 +18,13 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (2 days ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (3 days ago)
 - [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (1 week ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency vimeo/psalm to v7.34.0](https://github.com/tomasnorre/crawler/pull/1538) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
-- [Update dependency vimeo/psalm to v7.33.0](https://github.com/tomasnorre/crawler/pull/1537) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.36.0](https://github.com/tomasnorre/crawler/pull/1540) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
+- [Update dependency vimeo/psalm to v7.35.0](https://github.com/tomasnorre/crawler/pull/1539) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -42,11 +42,11 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
-- [symfony/http-kernel](https://github.com/symfony/http-kernel) - Provides a structured process for converting a Request into a Response (1 day ago)
-- [symfony/css-selector](https://github.com/symfony/css-selector) - Converts CSS selectors to XPath expressions (1 day ago)
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (1 day ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
-- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (1 day ago)
+- [symfony/http-kernel](https://github.com/symfony/http-kernel) - Provides a structured process for converting a Request into a Response (2 days ago)
+- [symfony/css-selector](https://github.com/symfony/css-selector) - Converts CSS selectors to XPath expressions (2 days ago)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (2 days ago)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (2 days ago)
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (2 days ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
