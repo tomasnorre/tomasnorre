@@ -18,17 +18,15 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (6 days ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (1 week ago)
 - [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (2 weeks ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency vimeo/psalm to v7.39.0](https://github.com/tomasnorre/crawler/pull/1545) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
-- [Update dependency rector/rector to v2.9.5](https://github.com/tomasnorre/crawler/pull/1544) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [georgringer/news](https://github.com/georgringer/news) ([14.1.3](https://github.com/georgringer/news/releases/tag/14.1.3), 1 week ago) - TYPO3 Extension news
+- [georgringer/news](https://github.com/georgringer/news) ([14.1.4](https://github.com/georgringer/news/releases/tag/14.1.4), 1 day ago) - TYPO3 Extension news
 - [tomasnorre/typo3-upload-ter](https://github.com/tomasnorre/typo3-upload-ter) ([v4.0.0](https://github.com/tomasnorre/typo3-upload-ter/releases/tag/v4.0.0), 3 weeks ago) - GitHub Action that helps you upload your Extensions to TER
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) ([13.0.1](https://github.com/tomasnorre/crawler/releases/tag/13.0.1), 1 month ago) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc.
 
@@ -42,11 +40,11 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
-- [webfactory/ssh-agent](https://github.com/webfactory/ssh-agent) - GitHub Action to setup `ssh-agent` with a private key (3 days ago)
-- [symfony/http-kernel](https://github.com/symfony/http-kernel) - Provides a structured process for converting a Request into a Response (5 days ago)
-- [symfony/css-selector](https://github.com/symfony/css-selector) - Converts CSS selectors to XPath expressions (5 days ago)
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (5 days ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (5 days ago)
+- [webfactory/ssh-agent](https://github.com/webfactory/ssh-agent) - GitHub Action to setup `ssh-agent` with a private key (4 days ago)
+- [symfony/http-kernel](https://github.com/symfony/http-kernel) - Provides a structured process for converting a Request into a Response (6 days ago)
+- [symfony/css-selector](https://github.com/symfony/css-selector) - Converts CSS selectors to XPath expressions (6 days ago)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (6 days ago)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (6 days ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
