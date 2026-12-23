@@ -18,16 +18,13 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (1 day ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (2 days ago)
 - [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (3 weeks ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency phpstan/phpstan to v2.4.1](https://github.com/tomasnorre/crawler/pull/1564) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [[TASK] Update Rector](https://github.com/tomasnorre/crawler/pull/1563) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency ssch/typo3-rector to v3.19.0](https://github.com/tomasnorre/crawler/pull/1562) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency tomasvotruba/type-coverage to v2.5.2](https://github.com/tomasnorre/crawler/pull/1561) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency symplify/phpstan-rules to v14.22.1](https://github.com/tomasnorre/crawler/pull/1560) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.48.2](https://github.com/tomasnorre/crawler/pull/1567) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency symplify/easy-coding-standard to v13.3.28](https://github.com/tomasnorre/crawler/pull/1566) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -45,11 +42,11 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
-- [WendellAdriel/mailnook](https://github.com/WendellAdriel/mailnook) - A local mail inbox for development and tests, built with Laravel Go (5 days ago)
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (6 days ago)
-- [scheb/2fa-totp](https://github.com/scheb/2fa-totp) - [READ ONLY] Extends scheb/2fa-bundle with two-factor authentication using TOTP (6 days ago)
-- [scheb/2fa-bundle](https://github.com/scheb/2fa-bundle) - [READ ONLY] A generic interface to implement two-factor authentication in Symfony applications (6 days ago)
-- [scheb/2fa-backup-code](https://github.com/scheb/2fa-backup-code) - [READ ONLY] Extends scheb/2fa-bundle with backup codes support (6 days ago)
+- [WendellAdriel/mailnook](https://github.com/WendellAdriel/mailnook) - A local mail inbox for development and tests, built with Laravel Go (6 days ago)
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 week ago)
+- [scheb/2fa-totp](https://github.com/scheb/2fa-totp) - [READ ONLY] Extends scheb/2fa-bundle with two-factor authentication using TOTP (1 week ago)
+- [scheb/2fa-bundle](https://github.com/scheb/2fa-bundle) - [READ ONLY] A generic interface to implement two-factor authentication in Symfony applications (1 week ago)
+- [scheb/2fa-backup-code](https://github.com/scheb/2fa-backup-code) - [READ ONLY] Extends scheb/2fa-bundle with backup codes support (1 week ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
