@@ -18,17 +18,19 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (6 days ago)
-- [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (3 weeks ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (1 week ago)
+- [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (4 weeks ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency vimeo/psalm to v7.54.0](https://github.com/tomasnorre/crawler/pull/1570) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency vimeo/psalm to v7.53.0](https://github.com/tomasnorre/crawler/pull/1569) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.56.0](https://github.com/tomasnorre/crawler/pull/1575) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (today)
+- [[BUGFIX] Check page access of queue entries in the Crawler log](https://github.com/tomasnorre/crawler/pull/1574) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [[BUGFIX] Check page access of queue entries in the Crawler log](https://github.com/tomasnorre/crawler/pull/1573) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [[BUGFIX] Check page access of queue entries in the Crawler log](https://github.com/tomasnorre/crawler/pull/1572) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [georgringer/news](https://github.com/georgringer/news) ([14.1.4](https://github.com/georgringer/news/releases/tag/14.1.4), 1 week ago) - TYPO3 Extension news
+- [georgringer/news](https://github.com/georgringer/news) ([14.1.4](https://github.com/georgringer/news/releases/tag/14.1.4), 2 weeks ago) - TYPO3 Extension news
 - [tomasnorre/typo3-upload-ter](https://github.com/tomasnorre/typo3-upload-ter) ([v4.0.0](https://github.com/tomasnorre/typo3-upload-ter/releases/tag/v4.0.0), 1 month ago) - GitHub Action that helps you upload your Extensions to TER
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) ([13.0.1](https://github.com/tomasnorre/crawler/releases/tag/13.0.1), 2 months ago) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc.
 
@@ -42,11 +44,11 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
+- [BlueRival/garm-proxmox-ve](https://github.com/BlueRival/garm-proxmox-ve) - A GARM provider that creates a new Proxmox VE virtual machine for each GitHub Actions job and deletes it when the job finishes. (1 day ago)
 - [WendellAdriel/mailnook](https://github.com/WendellAdriel/mailnook) - A local mail inbox for development and tests, built with Laravel Go (1 week ago)
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 week ago)
 - [scheb/2fa-totp](https://github.com/scheb/2fa-totp) - [READ ONLY] Extends scheb/2fa-bundle with two-factor authentication using TOTP (1 week ago)
 - [scheb/2fa-bundle](https://github.com/scheb/2fa-bundle) - [READ ONLY] A generic interface to implement two-factor authentication in Symfony applications (1 week ago)
-- [scheb/2fa-backup-code](https://github.com/scheb/2fa-backup-code) - [READ ONLY] Extends scheb/2fa-bundle with backup codes support (1 week ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
 
