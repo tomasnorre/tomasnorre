@@ -18,14 +18,14 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 #### 👷 Check out what I'm currently working on
 
 - [tomasnorre/crawler](https://github.com/tomasnorre/crawler) - Libraries and scripts for crawling the TYPO3 page tree. Used for re-caching, re-indexing, publishing applications etc. (1 day ago)
-- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (3 days ago)
+- [tomasnorre/dk-tomasnorre-blog](https://github.com/tomasnorre/dk-tomasnorre-blog) - This is the repository for my blog (4 days ago)
 - [TYPO3-Documentation/TYPO3CMS-Reference-CoreApi](https://github.com/TYPO3-Documentation/TYPO3CMS-Reference-CoreApi) - &#34;TYPO3 Explained&#34;: Main TYPO3 Core Document: Main classes, Security, TypoScript syntax, Extension API and much more (1 month ago)
 
 #### 🔨 Latest Pull Requests I published
 
-- [Update dependency symplify/easy-coding-standard to v13.4.1](https://github.com/tomasnorre/crawler/pull/1587) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency vimeo/psalm to v7.59.1](https://github.com/tomasnorre/crawler/pull/1586) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
-- [Update dependency symplify/easy-coding-standard to v13.4.0](https://github.com/tomasnorre/crawler/pull/1585) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency symplify/easy-coding-standard to v13.4.2](https://github.com/tomasnorre/crawler/pull/1589) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency vimeo/psalm to v7.62.0](https://github.com/tomasnorre/crawler/pull/1588) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (1 day ago)
+- [Update dependency symplify/easy-coding-standard to v13.4.1](https://github.com/tomasnorre/crawler/pull/1587) on [tomasnorre/crawler](https://github.com/tomasnorre/crawler) (2 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
@@ -43,10 +43,10 @@ Even if you don’t need my help right now, I’d truly appreciate it if you’d
 
 #### ⭐ Recent stars
 
-- [symfony/panther](https://github.com/symfony/panther) - A browser testing and web crawling library for PHP and Symfony (1 day ago)
-- [php-webdriver/php-webdriver](https://github.com/php-webdriver/php-webdriver) - PHP client for Selenium/WebDriver protocol. Previously facebook/php-webdriver (1 day ago)
-- [EasyCorp/EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) - EasyAdmin is a fast, beautiful and modern admin generator for Symfony applications. (1 day ago)
-- [BlueRival/garm-proxmox-ve](https://github.com/BlueRival/garm-proxmox-ve) - A GARM provider that creates a new Proxmox VE virtual machine for each GitHub Actions job and deletes it when the job finishes. (4 days ago)
+- [symfony/panther](https://github.com/symfony/panther) - A browser testing and web crawling library for PHP and Symfony (2 days ago)
+- [php-webdriver/php-webdriver](https://github.com/php-webdriver/php-webdriver) - PHP client for Selenium/WebDriver protocol. Previously facebook/php-webdriver (2 days ago)
+- [EasyCorp/EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) - EasyAdmin is a fast, beautiful and modern admin generator for Symfony applications. (2 days ago)
+- [BlueRival/garm-proxmox-ve](https://github.com/BlueRival/garm-proxmox-ve) - A GARM provider that creates a new Proxmox VE virtual machine for each GitHub Actions job and deletes it when the job finishes. (5 days ago)
 - [WendellAdriel/mailnook](https://github.com/WendellAdriel/mailnook) - A local mail inbox for development and tests, built with Laravel Go (2 weeks ago)
 
 #### ❤️ These awesome people [sponsor me](https://github.com/sponsors/tomasnorre) (thank you!)
